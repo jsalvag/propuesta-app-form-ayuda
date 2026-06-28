@@ -1,0 +1,97 @@
+- generic [ref=e9]:
+  - banner [ref=e10]:
+    - img [ref=e12]
+    - generic [ref=e15]:
+      - button "English" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - generic [ref=e19]:
+          - text: English
+          - img [ref=e20]
+      - link "Sign up" [ref=e22] [cursor=pointer]:
+        - /url: /sign-up
+        - generic [ref=e23]: Sign up
+  - main [ref=e26]:
+    - generic [ref=e29]:
+      - generic [ref=e31]:
+        - heading "Sign in to Cloudflare" [level=1] [ref=e33]
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - generic [ref=e39]:
+                - button "Continue with Google" [ref=e40] [cursor=pointer]:
+                  - img [ref=e41]
+                  - generic [ref=e48]: Google
+                - generic:
+                  - generic: Last used
+              - button "Continue with Apple" [ref=e50] [cursor=pointer]:
+                - img [ref=e51]
+                - generic [ref=e54]: Apple
+              - button "Continue with GitHub" [ref=e56] [cursor=pointer]:
+                - img [ref=e57]
+                - generic [ref=e63]: GitHub
+            - button "Continue with SSO" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - generic [ref=e68]: Continue with SSO
+          - generic [ref=e71]: or
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e76]:
+                - generic [ref=e79]: Email
+                - textbox "Email" [ref=e80]
+              - generic [ref=e83]:
+                - generic [ref=e86]: Password
+                - generic [ref=e87]:
+                  - textbox "Password" [ref=e89]
+                  - button "Show" [ref=e90] [cursor=pointer]:
+                    - img [ref=e91]
+            - button "Sign in" [ref=e95] [cursor=pointer]:
+              - generic [ref=e97]: Sign in
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - paragraph [ref=e100]: Don't have an account?
+            - button "Sign up" [ref=e101] [cursor=pointer]
+          - paragraph [ref=e102]:
+            - text: Forgot your
+            - link "email" [ref=e103] [cursor=pointer]:
+              - /url: /forgot-email
+            - text: or
+            - link "password" [ref=e104] [cursor=pointer]:
+              - /url: /forgot-password
+            - text: "?"
+      - paragraph [ref=e109]:
+        - text: By continuing, I agree to Cloudflare's
+        - link "terms" [ref=e110] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/subscriptionagreement/
+        - text: ","
+        - link "privacy policy" [ref=e111] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/privacypolicy/
+        - text: ", and"
+        - link "cookie policy" [ref=e112] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/cookie-policy/
+        - text: .
+  - contentinfo [ref=e113]:
+    - list [ref=e115]:
+      - listitem [ref=e116]:
+        - link "Support" [ref=e117] [cursor=pointer]:
+          - /url: https://support.cloudflare.com
+      - listitem [ref=e118]:
+        - link "System status" [ref=e119] [cursor=pointer]:
+          - /url: https://www.cloudflarestatus.com
+      - listitem [ref=e120]:
+        - link "Careers" [ref=e121] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/careers/
+      - listitem [ref=e122]:
+        - link "Terms of Use" [ref=e123] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/website-terms/
+      - listitem [ref=e124]:
+        - link "Report Security Issues" [ref=e125] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/disclosure/
+      - listitem [ref=e126]:
+        - link "Privacy Policy" [ref=e127] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/privacypolicy/
+      - listitem [ref=e128]:
+        - button "A blue and white pill with a checkmark and an x, representing privacy choices Cookie Preferences" [ref=e129] [cursor=pointer]:
+          - img "A blue and white pill with a checkmark and an x, representing privacy choices" [ref=e130]
+          - text: Cookie Preferences
+      - listitem [ref=e131]:
+        - generic [ref=e132]: © 2026 Cloudflare, Inc.

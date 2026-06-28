@@ -1,0 +1,58 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: Cargando
+        - progressbar [ref=e8]
+      - main [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - img [ref=e21]
+              - generic [ref=e26]: Iniciar sesión con Google
+            - img "Cloudflare Dashboard" [ref=e27]
+          - generic [ref=e28]:
+            - heading "Inicia sesión" [level=1] [ref=e29]
+            - generic [ref=e31]:
+              - text: Ir a
+              - button "Cloudflare Dashboard" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - generic [ref=e40]:
+            - generic [ref=e45]:
+              - textbox "Correo electrónico o teléfono" [active] [ref=e46]
+              - generic: Correo electrónico o teléfono
+            - button "¿Has olvidado tu correo electrónico?" [ref=e50] [cursor=pointer]
+          - generic [ref=e53]:
+            - text: Antes de usar esta aplicación, puedes leer la
+            - link "Política de Privacidad" [ref=e54] [cursor=pointer]:
+              - /url: https://www.cloudflare.com/privacypolicy/
+            - text: y los
+            - link "Términos del Servicio" [ref=e55] [cursor=pointer]:
+              - /url: https://www.cloudflare.com/website-terms/
+            - text: de Cloudflare Dashboard.
+        - generic [ref=e57]:
+          - button "Siguiente" [ref=e61]:
+            - generic [ref=e64]: Siguiente
+          - button "Crear cuenta" [ref=e69]:
+            - generic [ref=e72]: Crear cuenta
+    - contentinfo [ref=e76]:
+      - combobox "Cómo cambiar de idioma Español (España)" [ref=e80] [cursor=pointer]:
+        - generic:
+          - generic: Español (España)
+        - generic:
+          - img
+      - list [ref=e82]:
+        - listitem [ref=e83]:
+          - link "Abrir el Centro de Ayuda de Cuenta de Google (enlace externo, se abre en una ventana nueva)" [ref=e84] [cursor=pointer]:
+            - /url: https://support.google.com/accounts?hl=es&p=account_iph
+            - text: Ayuda
+        - listitem [ref=e85]:
+          - link "Política de Privacidad (enlace externo, se abre en una ventana nueva)" [ref=e86] [cursor=pointer]:
+            - /url: https://accounts.google.com/TOS?loc=AR&hl=es&privacy=true
+            - text: Privacidad
+        - listitem [ref=e87]:
+          - link "Términos del Servicio de Google (enlace externo, se abre en una ventana nueva)" [ref=e88] [cursor=pointer]:
+            - /url: https://accounts.google.com/TOS?loc=AR&hl=es
+            - text: Términos
+  - iframe [ref=e89]:
+    

@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
 import { Bindings } from '../types'
 import { validateCode, markCodeUsed } from '../utils/codes'
-import { v4 as uuidv4 } from 'uuid'
+
 
 const auth = new Hono<{ Bindings: Bindings }>()
 
@@ -28,7 +28,7 @@ auth.post('/register', async (c) => {
       return c.json({ success: false, error: 'Volunteer already registered with this code' }, 400)
     }
 
-    const volunteerId = uuidv4()
+    const volunteerId = crypto.randomUUID()
 
     // Insert volunteer
     await c.env.DB.prepare(
@@ -39,7 +39,7 @@ auth.post('/register', async (c) => {
     await markCodeUsed(c.env.DB, code, volunteerId)
 
     // Generate session token
-    const token = uuidv4()
+    const token = crypto.randomUUID()
     await c.env.SESSIONS.put(token, JSON.stringify({ volunteerId, role: codeValidation.role }), { expirationTtl: 2592000 })
 
     return c.json({

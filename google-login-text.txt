@@ -1,0 +1,1 @@
+"Cargando\nIniciar sesión con Google\nInicia sesión\nIr a Cloudflare Dashboard\nCorreo electrónico o teléfono\n¿Has olvidado tu correo electrónico?\nAntes de usar esta aplicación, puedes leer la Política de Privacidad y los Términos del Servicio de Cloudflare Dashboard.\nSiguiente\nCrear cuenta\nEspañol (España)\nAyuda\nPrivacidad\nTérminos"

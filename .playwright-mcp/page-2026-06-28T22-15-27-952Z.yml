@@ -1,0 +1,1131 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - img
+  - generic:
+    - banner:
+      - generic:
+        - link "Cloudflare logo" [ref=e2] [cursor=pointer]:
+          - /url: /
+          - img [ref=e3]
+        - navigation "Main navigation" [ref=e12]:
+          - generic [ref=e14]:
+            - link "Products" [ref=e16] [cursor=pointer]:
+              - /url: /products/
+              - text: Products
+              - img [ref=e17]
+            - link "Solutions" [ref=e19] [cursor=pointer]:
+              - /url: /solutions/
+              - text: Solutions
+              - img [ref=e20]
+            - link "Resources" [ref=e22] [cursor=pointer]:
+              - /url: /resource-hub/
+              - text: Resources
+              - img [ref=e23]
+            - link "Pricing" [ref=e25] [cursor=pointer]:
+              - /url: /plans/
+        - generic:
+          - generic:
+            - generic:
+              - link "Under attack?" [ref=e26] [cursor=pointer]:
+                - /url: /under-attack-hotline/
+                - img [ref=e28]
+                - generic: Under attack?
+              - link "Login" [ref=e30] [cursor=pointer]:
+                - /url: https://dash.cloudflare.com/login
+              - link "Contact sales" [ref=e31] [cursor=pointer]:
+                - /url: /resource/contact-enterprise-sales/
+          - generic:
+            - link:
+              - /url: https://dash.cloudflare.com/sign-up
+              - text: Start building
+  - main [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - img [ref=e36]
+        - img [ref=e37]
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic:
+              - img
+          - generic [ref=e41]:
+            - generic [ref=e42]: Agents Week is happening now April 13 - April 17! Check out the announcements here
+            - generic [ref=e43]:
+              - heading "Everything we learned from powering 20% of the Internet—yours by default" [level=1] [ref=e44]
+              - paragraph [ref=e46]: One platform for your apps, agents, and workforce. Build, secure, and scale without managing infrastructure.
+              - link "Start building for free" [ref=e47] [cursor=pointer]:
+                - /url: https://dash.cloudflare.com/sign-up
+                - generic [ref=e48]: Start building for free
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - 'heading "Region: Earth" [level=2] [ref=e52]'
+          - paragraph [ref=e53]: One smart network for workloads + security — close to users, close to data.
+        - generic [ref=e61]:
+          - generic [ref=e63]:
+            - img [ref=e65]
+            - heading "Run everywhere" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Security, connectivity, and code run in 335+ cities around the world, within 50ms of 95% of the world's population.
+          - generic [ref=e70]:
+            - img [ref=e72]
+            - heading "Run anywhere" [level=3] [ref=e74]
+            - paragraph [ref=e75]: Our network is close to your users, applications, and sites. It optimizes all your traffic from source to destination for low latency.
+          - generic [ref=e77]:
+            - img [ref=e79]
+            - heading "Run at massive scale" [level=3] [ref=e81]
+            - paragraph [ref=e82]: No more capacity planning. Ever.
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "Cloudflare powers 42% of the Fortune 500" [level=2] [ref=e86]
+          - paragraph [ref=e87]: Trusted by the teams you trust.
+        - generic [ref=e88]:
+          - region "Customer stories" [ref=e91]:
+            - generic [ref=e92]:
+              - navigation "Choose a customer story" [ref=e99]:
+                - generic [ref=e100]:
+                  - button "Currently showing the Shopify customer story" [ref=e101] [cursor=pointer]:
+                    - generic [ref=e102]:
+                      - img [ref=e104]
+                      - generic [ref=e106]: Shopify
+                  - button "Show the Character.AI customer story" [ref=e107] [cursor=pointer]:
+                    - generic [ref=e108]:
+                      - img [ref=e110]
+                      - generic [ref=e112]: Character.AI
+                  - button "Show the Intercom customer story" [ref=e113] [cursor=pointer]:
+                    - generic [ref=e114]:
+                      - img [ref=e116]
+                      - generic [ref=e118]: Intercom
+                  - button "Show the DoorDash customer story" [ref=e119] [cursor=pointer]:
+                    - generic [ref=e120]:
+                      - img [ref=e122]
+                      - generic [ref=e124]: DoorDash
+                  - button "Show the Discord customer story" [ref=e125] [cursor=pointer]:
+                    - generic [ref=e126]:
+                      - img [ref=e128]
+                      - generic [ref=e130]: Discord
+                  - button "Show the Zendesk customer story" [ref=e131] [cursor=pointer]:
+                    - generic [ref=e132]:
+                      - img [ref=e134]
+                      - generic [ref=e136]: Zendesk
+                  - button "Show the Lovable customer story" [ref=e137] [cursor=pointer]:
+                    - generic [ref=e138]:
+                      - img [ref=e140]
+                      - generic [ref=e142]: Lovable
+                  - button "Show the npm customer story" [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144]:
+                      - img [ref=e146]
+                      - generic [ref=e148]: npm
+                  - button "Show the SiteGPT customer story" [ref=e149] [cursor=pointer]:
+                    - generic [ref=e150]:
+                      - img [ref=e152]
+                      - generic [ref=e154]: SiteGPT
+                  - button "Show the Liveblocks customer story" [ref=e155] [cursor=pointer]:
+                    - generic [ref=e156]:
+                      - img [ref=e158]
+                      - generic [ref=e160]: Liveblocks
+                  - button "Show the Leagued customer story" [ref=e161] [cursor=pointer]:
+                    - generic [ref=e162]:
+                      - img [ref=e164]
+                      - generic [ref=e166]: Leagued
+                  - button "Show the Seated customer story" [ref=e167] [cursor=pointer]:
+                    - generic [ref=e168]:
+                      - img [ref=e170]
+                      - generic [ref=e172]: Seated
+                  - button "Show the Shopify customer story" [ref=e173] [cursor=pointer]:
+                    - generic [ref=e174]:
+                      - img [ref=e176]
+                      - generic [ref=e178]: Shopify
+                  - button "Show the Character.AI customer story" [ref=e179] [cursor=pointer]:
+                    - generic [ref=e180]:
+                      - img [ref=e182]
+                      - generic [ref=e184]: Character.AI
+                  - button "Show the Intercom customer story" [ref=e185] [cursor=pointer]:
+                    - generic [ref=e186]:
+                      - img [ref=e188]
+                      - generic [ref=e190]: Intercom
+                  - button "Show the DoorDash customer story" [ref=e191] [cursor=pointer]:
+                    - generic [ref=e192]:
+                      - img [ref=e194]
+                      - generic [ref=e196]: DoorDash
+              - 'region "Story: Shopify" [ref=e197]':
+                - button "Pause customer story and logo rotation" [ref=e198] [cursor=pointer]:
+                  - img
+                  - generic [ref=e199]: Pause
+                - generic [ref=e206]:
+                  - generic [ref=e209]:
+                    - img [ref=e212]
+                    - img "Duncan Davidson" [ref=e214]
+                  - blockquote [ref=e216]:
+                    - heading "For Shopify, the real challenge is not about how many different pieces of complex technology we can use but the opposite. Cloudflare helps us find a simple way to achieve something very complex that we can scale and maintain." [level=3] [ref=e217]:
+                      - generic [ref=e218]: “
+                      - generic [ref=e219]: For Shopify, the real challenge is not about how many different pieces of complex technology we can use but the opposite. Cloudflare helps us find a simple way to achieve something very complex that we can scale and maintain.
+                      - text: ”
+                  - paragraph [ref=e221]:
+                    - strong [ref=e222]: Duncan Davidson
+                    - text: ", VP of Developer Productivity, Shopify"
+          - paragraph [ref=e223]: And thousands more...
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - img [ref=e231]
+              - img [ref=e233]
+              - img [ref=e235]
+              - img [ref=e237]
+              - img [ref=e239]
+              - img [ref=e241]
+              - img [ref=e243]
+              - img [ref=e245]
+              - img [ref=e247]
+              - img [ref=e249]
+              - img [ref=e251]
+              - img [ref=e253]
+              - img [ref=e255]
+              - img [ref=e257]
+              - img [ref=e259]
+              - img [ref=e261]
+              - img [ref=e263]
+              - img [ref=e265]
+              - img [ref=e267]
+              - img [ref=e269]
+              - img [ref=e271]
+              - img [ref=e273]
+              - img [ref=e275]
+              - img [ref=e277]
+              - img [ref=e279]
+              - img [ref=e281]
+              - img [ref=e283]
+              - img [ref=e285]
+              - img [ref=e287]
+              - img [ref=e289]
+              - img [ref=e291]
+              - img [ref=e293]
+            - generic [ref=e294]:
+              - img [ref=e296]
+              - img [ref=e298]
+              - img [ref=e300]
+              - img [ref=e302]
+              - img [ref=e304]
+              - img [ref=e306]
+              - img [ref=e308]
+              - img [ref=e310]
+              - img [ref=e312]
+              - img [ref=e314]
+              - img [ref=e316]
+              - img [ref=e318]
+              - img [ref=e320]
+              - img [ref=e322]
+              - img [ref=e324]
+              - img [ref=e326]
+              - img [ref=e328]
+              - img [ref=e330]
+              - img [ref=e332]
+              - img [ref=e334]
+              - img [ref=e336]
+              - img [ref=e338]
+              - img [ref=e340]
+              - img [ref=e342]
+              - img [ref=e344]
+              - img [ref=e346]
+              - img [ref=e348]
+              - img [ref=e350]
+              - img [ref=e352]
+              - img [ref=e354]
+              - img [ref=e356]
+              - img [ref=e358]
+      - generic [ref=e361]:
+        - heading "Why choose Cloudflare" [level=2] [ref=e362]
+        - paragraph [ref=e364]:
+          - text: Everything needed to
+          - generic [ref=e365]:
+            - generic [ref=e366]: build
+            - generic [ref=e368]: secure,
+            - generic [ref=e370]: performant
+            - generic [ref=e372]: applications
+      - generic [ref=e375]:
+        - generic [ref=e376]:
+          - generic:
+            - generic:
+              - img
+              - img
+        - generic [ref=e377]:
+          - heading "Fighting infra with “cloud”" [level=3] [ref=e378]
+          - generic [ref=e380]:
+            - generic [ref=e382]:
+              - img
+              - generic [ref=e385]: "\"Egress costs just doubled this week — caching not working at edge. Can we fix this by EOD?\""
+            - generic [ref=e387]:
+              - img
+              - generic [ref=e389]:
+                - img [ref=e390]
+                - generic [ref=e392]: "STATUS: UNRESOLVED"
+            - generic [ref=e394]:
+              - img
+              - generic [ref=e396]:
+                - img [ref=e397]
+                - generic [ref=e399]: 2931 Open incidents
+            - generic [ref=e401]:
+              - img
+              - generic [ref=e403]:
+                - img [ref=e404]
+                - generic [ref=e406]: 2931 Open incidents
+            - generic [ref=e408]:
+              - img
+              - generic [ref=e410]:
+                - generic [ref=e412]: P0
+                - generic [ref=e413]: High Latency!!!!!!
+                - generic [ref=e414]: ~150–250ms RTT per request
+            - generic [ref=e416]:
+              - img
+              - generic [ref=e418]:
+                - generic [ref=e420]: P0
+                - generic [ref=e421]: High Latency!!!!!!
+                - generic [ref=e422]: ~150–250ms RTT per request
+            - generic [ref=e424]:
+              - img
+              - generic [ref=e426]:
+                - generic [ref=e428]: P0
+                - generic [ref=e429]: High Latency!!!!!!
+                - generic [ref=e430]: ~150–250ms RTT per request
+            - generic [ref=e432]:
+              - img
+              - generic [ref=e434]:
+                - img [ref=e435]
+                - generic [ref=e437]: "\"Origin IP exposed, getting hit with direct DDoS traffic. Need to lock down ASAP.\""
+            - generic [ref=e439]:
+              - img
+              - generic [ref=e441]:
+                - img [ref=e442]
+                - generic [ref=e444]: Bandwidth usage alert
+                - generic [ref=e445]: You have exceeded your bandwidth limit for the month.
+            - generic [ref=e447]:
+              - img
+              - generic [ref=e449]:
+                - img [ref=e450]
+                - generic [ref=e452]: Bandwidth usage alert
+                - generic [ref=e453]: You have exceeded your bandwidth limit for the month.
+            - generic [ref=e455]:
+              - img
+              - generic [ref=e457]:
+                - img [ref=e458]
+                - generic [ref=e460]: Summer Intern
+                - generic [ref=e461]: "\"I fixed the errors by pushing the env file to production.\""
+            - generic [ref=e463]:
+              - img
+              - generic [ref=e466]: "\"Cache hit ratio just tanked to 12%. Origin egress is 14× normal — this month's bill is going to be brutal.\""
+            - generic [ref=e468]:
+              - img
+              - generic [ref=e470]:
+                - img [ref=e471]
+                - generic [ref=e474]: P0
+                - generic [ref=e475]: Credential stuffing detected
+                - generic [ref=e476]: 142K login attempts from 38K IPs in the last 5 minutes.
+            - generic [ref=e478]:
+              - img
+              - generic [ref=e480]:
+                - img [ref=e481]
+                - generic [ref=e484]: P0
+                - generic [ref=e485]: Credential stuffing detected
+                - generic [ref=e486]: 142K login attempts from 38K IPs in the last 5 minutes.
+            - generic [ref=e488]:
+              - img
+              - generic [ref=e490]:
+                - img [ref=e491]
+                - generic [ref=e493]: "\"VPN concentrator pegged at 98% — APAC engineering can't reach staging again.\""
+            - generic [ref=e495]:
+              - img
+              - generic [ref=e497]:
+                - img [ref=e498]
+                - generic [ref=e500]: Sensitive data exfiltration
+                - generic [ref=e501]: 12 customer records pasted into a public AI tool in the last hour.
+            - generic [ref=e503]:
+              - img
+              - generic [ref=e505]:
+                - img [ref=e506]
+                - generic [ref=e508]: Employee clicked phishing link. SSO session may be compromised.
+            - generic [ref=e510]:
+              - img
+              - generic [ref=e512]:
+                - img [ref=e513]
+                - generic [ref=e515]: MPLS circuit down
+                - generic [ref=e516]: "Singapore ↔ Frankfurt. Carrier ETA: 4–6 hours."
+        - generic [ref=e517]:
+          - heading "Shipping with Cloudflare" [level=3] [ref=e670]:
+            - text: Shipping with
+            - text: Cloudflare
+          - generic [ref=e673]:
+            - img [ref=e674]
+            - generic [ref=e676]:
+              - generic [ref=e677]: Pushed
+              - generic [ref=e678]: Onboarded
+            - generic [ref=e683]:
+              - generic [ref=e685]: "7"
+              - generic [ref=e687]: "2"
+            - generic [ref=e688]:
+              - generic [ref=e689]: new updates today
+              - generic [ref=e690]: employees today
+      - generic [ref=e693]:
+        - heading "Pay only when your code runs" [level=2] [ref=e695]:
+          - text: Pay only
+          - generic [ref=e696]:
+            - generic [ref=e697]: when
+            - generic [ref=e699]: your
+            - generic [ref=e701]: code
+            - generic [ref=e703]: runs
+        - paragraph [ref=e704]: (Not to keep servers warm.)
+      - generic [ref=e708]:
+        - tablist "Platform categories" [ref=e715]:
+          - generic [ref=e716]:
+            - tab "Network & CDN tab" [selected] [ref=e717] [cursor=pointer]:
+              - img [ref=e718]
+              - text: Network & CDN
+            - tab "SASE / Zero Trust tab" [ref=e720] [cursor=pointer]:
+              - img [ref=e721]
+              - text: SASE / Zero Trust
+            - tab "Compute & Storage tab" [ref=e723] [cursor=pointer]:
+              - img [ref=e724]
+              - text: Compute & Storage
+            - generic:
+              - generic:
+                - img
+                - text: Network & CDN
+              - generic:
+                - img
+                - text: SASE / Zero Trust
+              - generic:
+                - img
+                - text: Compute & Storage
+        - generic [ref=e728]:
+          - tabpanel "Network & CDN tab" [ref=e729]:
+            - generic [ref=e730]:
+              - generic [ref=e731]:
+                - generic [ref=e732]:
+                  - heading "Pay for clean traffic" [level=3] [ref=e733]
+                  - paragraph [ref=e734]: One stack of security and performance for every site — same DDoS mitigation, same global CDN, same network at every tier. You only pay for the depth your site needs.
+                - generic [ref=e736]:
+                  - generic [ref=e737]:
+                    - generic [ref=e738]: Visitor traffic
+                    - generic [ref=e739]: Your site
+                  - generic [ref=e740]:
+                    - generic [ref=e741]:
+                      - img
+                      - generic [ref=e743]:
+                        - img [ref=e744]
+                        - generic [ref=e746]: CDN
+                    - generic [ref=e748]:
+                      - img
+                      - generic [ref=e750]:
+                        - img [ref=e751]
+                        - generic [ref=e753]: DDoS
+                    - generic [ref=e755]:
+                      - img
+                      - generic [ref=e757]:
+                        - img [ref=e758]
+                        - generic [ref=e760]: SSL
+                    - generic [ref=e762]:
+                      - img
+                      - generic [ref=e764]:
+                        - img [ref=e765]
+                        - generic [ref=e767]: WAF
+                    - generic [ref=e769]:
+                      - img
+                      - generic [ref=e771]:
+                        - img [ref=e772]
+                        - generic [ref=e774]: Bot
+                  - generic [ref=e775]: Same protection at every tier — paid plans add depth
+              - generic [ref=e776]:
+                - generic [ref=e777]:
+                  - paragraph [ref=e778]:
+                    - strong [ref=e779]: Free
+                    - text: for hobby projects
+                  - generic [ref=e781]:
+                    - heading "$0" [level=4] [ref=e782]
+                    - generic [ref=e783]: /month
+                  - generic [ref=e784]:
+                    - generic [ref=e786]: Unmetered DDoS
+                    - generic [ref=e788]: Universal SSL
+                    - generic [ref=e790]: Global CDN
+                  - link "See Free plan" [ref=e791] [cursor=pointer]:
+                    - /url: /plans#application-services
+                - generic [ref=e792]:
+                  - paragraph [ref=e793]:
+                    - strong [ref=e794]: Pro
+                    - text: for pro websites
+                  - generic [ref=e795]:
+                    - generic [ref=e796]:
+                      - heading "$20" [level=4] [ref=e797]
+                      - generic [ref=e798]: /mo billed annually
+                    - generic [ref=e799]: or $25/mo billed monthly
+                  - generic [ref=e800]:
+                    - generic [ref=e802]: Image optimization
+                    - generic [ref=e804]: Bot protection
+                    - generic [ref=e806]: Ticket support
+                  - link "See Pro plan" [ref=e807] [cursor=pointer]:
+                    - /url: /plans#application-services
+                - generic [ref=e808]:
+                  - paragraph [ref=e809]:
+                    - strong [ref=e810]: Business
+                    - text: for small business
+                  - generic [ref=e811]:
+                    - generic [ref=e812]:
+                      - heading "$200" [level=4] [ref=e813]
+                      - generic [ref=e814]: /mo billed annually
+                    - generic [ref=e815]: or $250/mo billed monthly
+                  - generic [ref=e816]:
+                    - generic [ref=e818]: PCI DSS 4.0
+                    - generic [ref=e820]: 100% uptime SLA
+                    - generic [ref=e822]: Chat support
+                  - link "See Business plan" [ref=e823] [cursor=pointer]:
+                    - /url: /plans#application-services
+                - generic [ref=e824]:
+                  - paragraph [ref=e825]:
+                    - strong [ref=e826]: Contract
+                    - text: for mission-critical
+                  - generic [ref=e827]:
+                    - heading "Custom" [level=4] [ref=e829]
+                    - generic [ref=e830]: Billed annually
+                  - generic [ref=e831]:
+                    - generic [ref=e833]: Network priority
+                    - generic [ref=e835]: 24/7 support
+                    - generic [ref=e837]: Custom contracts
+                  - link "See Contract plan" [ref=e838] [cursor=pointer]:
+                    - /url: /plans#application-services
+            - generic [ref=e839]:
+              - img
+          - tabpanel [ref=e840]:
+            - generic [ref=e841]:
+              - generic [ref=e842]:
+                - generic [ref=e843]:
+                  - heading [level=6] [ref=e844]: Pay for active employees
+                  - paragraph [ref=e845]: Connect and secure users, devices, and data on one Zero Trust platform. The first 50 employees are on us — scale to thousands at a flat per-user rate.
+                - generic [ref=e847]:
+                  - heading [level=6] [ref=e849]: 50 users on us
+                  - generic [ref=e901]:
+                    - heading [level=6] [ref=e902]: Then $7 per active user
+                    - generic [ref=e903]: Billed monthly · scales to thousands
+              - generic [ref=e904]:
+                - generic [ref=e905]:
+                  - paragraph [ref=e906]:
+                    - strong [ref=e907]: Free
+                    - text: for teams under 50
+                  - generic [ref=e909]:
+                    - heading [level=4] [ref=e910]: $0
+                    - generic [ref=e911]: forever
+                  - generic [ref=e912]:
+                    - generic [ref=e914]: ZTNA, SWG & DEX
+                    - generic [ref=e916]: 24h log retention
+                    - generic [ref=e918]: Community support
+                  - link [ref=e919] [cursor=pointer]:
+                    - /url: /plans#sase
+                    - text: See Free plan
+                - generic [ref=e920]:
+                  - paragraph [ref=e921]:
+                    - strong [ref=e922]: Pay-as-you-go
+                    - text: scales with headcount
+                  - generic [ref=e924]:
+                    - heading [level=4] [ref=e925]: $7
+                    - generic [ref=e926]: /user/month
+                  - generic [ref=e927]:
+                    - generic [ref=e929]: 100% uptime SLA
+                    - generic [ref=e931]: 30-day logs
+                    - generic [ref=e933]: Chat & ticket support
+                  - link [ref=e934] [cursor=pointer]:
+                    - /url: /plans#sase
+                    - text: See Pay-as-you-go plan
+                - generic [ref=e935]:
+                  - paragraph [ref=e936]:
+                    - strong [ref=e937]: Contract
+                    - text: for full-featured SASE
+                  - generic [ref=e939]:
+                    - heading [level=4] [ref=e940]: Custom
+                    - generic [ref=e941]: Annual price per user
+                  - generic [ref=e942]:
+                    - generic [ref=e944]: Unlimited CASB & DLP
+                    - generic [ref=e946]: Logpush
+                    - generic [ref=e948]: 24/7 phone support
+                  - link [ref=e949] [cursor=pointer]:
+                    - /url: /plans#sase
+                    - text: See Contract plan
+            - generic [ref=e950]:
+              - img
+          - tabpanel [ref=e951]:
+            - generic [ref=e952]:
+              - generic [ref=e954]:
+                - generic [ref=e955]:
+                  - heading [level=6] [ref=e956]: Wall Clock vs. CPU Time
+                  - paragraph [ref=e957]: Never pay for idle time waiting for slow APIs, LLMs, or humans. Cloudflare charges only for compute, not wall time, even during long agent workflows or hibernating WebSockets.
+                - generic [ref=e958]:
+                  - generic [ref=e960]:
+                    - generic [ref=e966]: 1ms
+                    - generic [ref=e968]:
+                      - generic [ref=e971]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                      - generic [ref=e973]: LLM Call 2500ms
+                    - generic [ref=e978]: 0.5ms
+                    - generic [ref=e980]:
+                      - generic [ref=e983]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                          - generic:
+                            - generic:
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                              - generic: free
+                      - generic [ref=e985]: API Call 300ms
+                    - generic [ref=e990]: 0.75ms
+                  - generic [ref=e992]:
+                    - code [ref=e996]: Paid
+                    - code [ref=e999]: Free
+              - generic [ref=e1001]:
+                - generic [ref=e1002]:
+                  - generic [ref=e1003]:
+                    - generic [ref=e1004]:
+                      - heading [level=4] [ref=e1005]: Free
+                      - paragraph [ref=e1006]: No credit card needed
+                    - link [ref=e1007] [cursor=pointer]:
+                      - /url: /plans#developer-platform
+                      - text: See more
+                  - generic [ref=e1008]:
+                    - tablist [ref=e1010]:
+                      - tab [selected] [ref=e1011] [cursor=pointer]: Workers
+                      - tab [ref=e1012] [cursor=pointer]: Durable Objects
+                      - tab [ref=e1013] [cursor=pointer]: Workers KV
+                    - generic [ref=e1014]:
+                      - tabpanel [ref=e1015]:
+                        - generic [ref=e1017]:
+                          - heading [level=6] [ref=e1018]: 100,000
+                          - paragraph [ref=e1019]: / daily requests
+                        - generic [ref=e1021]:
+                          - heading [level=6] [ref=e1022]: 1 million
+                          - paragraph [ref=e1023]: / KV daily reads
+                        - generic [ref=e1025]:
+                          - heading [level=6] [ref=e1026]: "25"
+                          - paragraph [ref=e1027]: / AI daily requests
+                        - generic [ref=e1029]:
+                          - heading [level=6] [ref=e1030]: 10GB
+                          - paragraph [ref=e1031]: / R2 Storage
+                      - tabpanel [ref=e1032]:
+                        - generic [ref=e1034]:
+                          - heading [level=6] [ref=e1035]: 5 GB
+                          - paragraph [ref=e1036]: / SQL Stored Data
+                        - generic [ref=e1038]:
+                          - heading [level=6] [ref=e1039]: 1 GB
+                          - paragraph [ref=e1040]: / Stored Data (KV)
+                      - tabpanel [ref=e1041]:
+                        - generic [ref=e1043]:
+                          - heading [level=6] [ref=e1044]: 1 GB
+                          - paragraph [ref=e1045]: / Stored Data
+                        - generic [ref=e1047]:
+                          - heading [level=6] [ref=e1048]: 100,000
+                          - paragraph [ref=e1049]: / Read requests
+                        - generic [ref=e1051]:
+                          - heading [level=6] [ref=e1052]: 1,000
+                          - paragraph [ref=e1053]: / Write/Delete/List requests
+                - generic [ref=e1054]:
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]:
+                      - heading [level=4] [ref=e1057]: Paid
+                      - paragraph [ref=e1058]: Starts at $5/month
+                    - link [ref=e1059] [cursor=pointer]:
+                      - /url: /plans#developer-platform
+                      - text: See more
+                  - generic [ref=e1060]:
+                    - tablist [ref=e1062]:
+                      - tab [selected] [ref=e1063] [cursor=pointer]: Workers
+                      - tab [ref=e1064] [cursor=pointer]: Durable Objects
+                      - tab [ref=e1065] [cursor=pointer]: Workers KV
+                    - generic [ref=e1066]:
+                      - tabpanel [ref=e1067]:
+                        - generic [ref=e1069]:
+                          - heading [level=6] [ref=e1070]: $0.30
+                          - paragraph [ref=e1071]: / million requests
+                        - generic [ref=e1073]:
+                          - heading [level=6] [ref=e1074]: $0.02
+                          - paragraph [ref=e1075]: / million CPU ms
+                      - tabpanel [ref=e1076]:
+                        - generic [ref=e1078]:
+                          - heading [level=6] [ref=e1079]: $0.15
+                          - paragraph [ref=e1080]: / million
+                        - generic [ref=e1082]:
+                          - heading [level=6] [ref=e1083]: $12.50
+                          - paragraph [ref=e1084]: / million GB-s
+                        - generic [ref=e1086]:
+                          - heading [level=6] [ref=e1087]: $0.001
+                          - paragraph [ref=e1088]: / million Read rows
+                        - generic [ref=e1090]:
+                          - heading [level=6] [ref=e1091]: $1.00
+                          - paragraph [ref=e1092]: / million Written rows
+                      - tabpanel [ref=e1093]:
+                        - generic [ref=e1095]:
+                          - heading [level=6] [ref=e1096]: $0.50
+                          - paragraph [ref=e1097]: / GB-month
+                        - generic [ref=e1099]:
+                          - heading [level=6] [ref=e1100]: $0.50
+                          - paragraph [ref=e1101]: / million Read requests
+                        - generic [ref=e1103]:
+                          - heading [level=6] [ref=e1104]: $5.00
+                          - paragraph [ref=e1105]: / million Write/Delete/List requests
+      - generic [ref=e1108]:
+        - heading "Tailored to your team" [level=3] [ref=e1109]
+        - paragraph [ref=e1110]: Easy to use for both startups and the world’s largest enterprises.
+      - generic [ref=e1113]:
+        - generic [ref=e1115]:
+          - generic [ref=e1118]:
+            - img [ref=e1119]
+            - img [ref=e1122]
+          - generic [ref=e1125]:
+            - heading "Fits into your existing workflows" [level=3] [ref=e1126]
+            - paragraph [ref=e1127]: Git, GitHub Actions, VS Code, and any framework. No proprietary tools or vendor lock-in.
+        - generic [ref=e1129]:
+          - img [ref=e1130]
+          - heading "One network for users, apps, and data" [level=3] [ref=e1132]
+          - paragraph [ref=e1133]: Whether you're shipping code, securing employees, or connecting branches, it all runs on the same global network — managed from one dashboard, billed as one platform.
+        - generic [ref=e1135]:
+          - img [ref=e1136]
+          - heading "Secure by default" [level=3] [ref=e1138]
+          - paragraph [ref=e1139]: DDoS protection, WAF, bot management, and Zero Trust controls are built into the network and run on every request from day one.
+        - generic [ref=e1141]:
+          - generic [ref=e1142]:
+            - heading "Fast path to AI adoption" [level=3] [ref=e1143]
+            - paragraph [ref=e1144]: Build, deploy, and govern AI agents on the same network. Secure MCP portals, identity-aware access, and built-in inference make production AI a one-step deploy.
+          - generic [ref=e1146]:
+            - generic [ref=e1149]:
+              - generic [ref=e1150]: Launching agents to analyze repository…
+              - generic [ref=e1151]:
+                - generic [ref=e1154]: 3 background agents launched
+                - generic [ref=e1155]:
+                  - generic [ref=e1157]:
+                    - generic [ref=e1158]:
+                      - img [ref=e1159]
+                      - generic [ref=e1162]: review-agent
+                    - generic [ref=e1163]:
+                      - img [ref=e1164]
+                      - generic [ref=e1166]:
+                        - generic [ref=e1167]: scanning PRs
+                        - generic [ref=e1170]: 179.6k tokens
+                  - generic [ref=e1172]:
+                    - generic [ref=e1173]:
+                      - img [ref=e1174]
+                      - generic [ref=e1177]: test-agent
+                    - generic [ref=e1178]:
+                      - img [ref=e1179]
+                      - generic [ref=e1181]:
+                        - generic [ref=e1182]: running checks
+                        - generic [ref=e1185]: 8k tokens
+                  - generic [ref=e1187]:
+                    - generic [ref=e1188]:
+                      - img [ref=e1189]
+                      - generic [ref=e1192]: docs-agent
+                    - generic [ref=e1193]:
+                      - img [ref=e1194]
+                      - generic [ref=e1196]:
+                        - generic [ref=e1197]: fixed documentation
+                        - generic [ref=e1200]: 56 tokens
+              - generic [ref=e1219]:
+                - text: Agents frontend analysis loading
+                - generic [ref=e1220]: ...
+            - generic [ref=e1221]:
+              - generic:
+                - img
+            - generic [ref=e1223]:
+              - generic [ref=e1224]: ">"
+              - button [ref=e1226] [cursor=pointer]:
+                - generic [ref=e1227]: Enter
+                - img [ref=e1229]
+      - generic [ref=e1232]:
+        - img [ref=e1233]
+        - img [ref=e1234]
+        - generic [ref=e1236]:
+          - generic [ref=e1244]:
+            - heading "Build without boundaries" [level=1] [ref=e1245]
+            - paragraph [ref=e1246]: Join thousands of developers who've eliminated infrastructure complexity and deployed globally with Cloudflare. Start building for free — no credit card required.
+            - generic [ref=e1247]:
+              - link "Start building for free" [ref=e1249] [cursor=pointer]:
+                - /url: https://dash.cloudflare.com/sign-up
+                - generic [ref=e1251]: Start building for free
+              - link "View docs" [ref=e1253] [cursor=pointer]:
+                - /url: https://developers.cloudflare.com/
+                - generic [ref=e1255]: View docs
+          - generic [ref=e1259]:
+            - generic [ref=e1261]:
+              - generic [ref=e1262]:
+                - img [ref=e1263]
+                - generic [ref=e1265]: No cold starts or region complexity
+              - generic [ref=e1266]:
+                - img [ref=e1267]
+                - generic [ref=e1269]: SASE and Zero Trust without the complexity
+              - generic [ref=e1270]:
+                - img [ref=e1271]
+                - generic [ref=e1273]: Deploy to 330+ cities instantly
+              - generic [ref=e1274]:
+                - img [ref=e1275]
+                - generic [ref=e1277]: Defend against the Internet's biggest DDoS attacks
+              - generic [ref=e1278]:
+                - img [ref=e1279]
+                - generic [ref=e1281]: Predictable pricing without surprises
+              - generic [ref=e1282]:
+                - img [ref=e1283]
+                - generic [ref=e1285]: Identity-aware Zero Trust access that retires your VPN
+              - generic [ref=e1286]:
+                - img [ref=e1287]
+                - generic [ref=e1289]: Battle-tested infrastructure powering millions
+              - generic [ref=e1290]:
+                - img [ref=e1291]
+                - generic [ref=e1293]: CDN, WAF, and DNS faster than the public Internet
+              - generic [ref=e1294]:
+                - img [ref=e1295]
+                - generic [ref=e1297]: No cold starts or region complexity
+              - generic [ref=e1298]:
+                - img [ref=e1299]
+                - generic [ref=e1301]: SASE and Zero Trust without the complexity
+              - generic [ref=e1302]:
+                - img [ref=e1303]
+                - generic [ref=e1305]: Deploy to 330+ cities instantly
+              - generic [ref=e1306]:
+                - img [ref=e1307]
+                - generic [ref=e1309]: Defend against the Internet's biggest DDoS attacks
+              - generic [ref=e1310]:
+                - img [ref=e1311]
+                - generic [ref=e1313]: Predictable pricing without surprises
+              - generic [ref=e1314]:
+                - img [ref=e1315]
+                - generic [ref=e1317]: Identity-aware Zero Trust access that retires your VPN
+              - generic [ref=e1318]:
+                - img [ref=e1319]
+                - generic [ref=e1321]: Battle-tested infrastructure powering millions
+              - generic [ref=e1322]:
+                - img [ref=e1323]
+                - generic [ref=e1325]: CDN, WAF, and DNS faster than the public Internet
+            - generic [ref=e1327]:
+              - generic [ref=e1328]:
+                - img [ref=e1329]
+                - generic [ref=e1331]: No cold starts or region complexity
+              - generic [ref=e1332]:
+                - img [ref=e1333]
+                - generic [ref=e1335]: SASE and Zero Trust without the complexity
+              - generic [ref=e1336]:
+                - img [ref=e1337]
+                - generic [ref=e1339]: Deploy to 330+ cities instantly
+              - generic [ref=e1340]:
+                - img [ref=e1341]
+                - generic [ref=e1343]: Defend against the Internet's biggest DDoS attacks
+              - generic [ref=e1344]:
+                - img [ref=e1345]
+                - generic [ref=e1347]: Predictable pricing without surprises
+              - generic [ref=e1348]:
+                - img [ref=e1349]
+                - generic [ref=e1351]: Identity-aware Zero Trust access that retires your VPN
+              - generic [ref=e1352]:
+                - img [ref=e1353]
+                - generic [ref=e1355]: Battle-tested infrastructure powering millions
+              - generic [ref=e1356]:
+                - img [ref=e1357]
+                - generic [ref=e1359]: CDN, WAF, and DNS faster than the public Internet
+              - generic [ref=e1360]:
+                - img [ref=e1361]
+                - generic [ref=e1363]: No cold starts or region complexity
+              - generic [ref=e1364]:
+                - img [ref=e1365]
+                - generic [ref=e1367]: SASE and Zero Trust without the complexity
+              - generic [ref=e1368]:
+                - img [ref=e1369]
+                - generic [ref=e1371]: Deploy to 330+ cities instantly
+              - generic [ref=e1372]:
+                - img [ref=e1373]
+                - generic [ref=e1375]: Defend against the Internet's biggest DDoS attacks
+              - generic [ref=e1376]:
+                - img [ref=e1377]
+                - generic [ref=e1379]: Predictable pricing without surprises
+              - generic [ref=e1380]:
+                - img [ref=e1381]
+                - generic [ref=e1383]: Identity-aware Zero Trust access that retires your VPN
+              - generic [ref=e1384]:
+                - img [ref=e1385]
+                - generic [ref=e1387]: Battle-tested infrastructure powering millions
+              - generic [ref=e1388]:
+                - img [ref=e1389]
+                - generic [ref=e1391]: CDN, WAF, and DNS faster than the public Internet
+  - contentinfo [ref=e1393]:
+    - generic [ref=e1394]:
+      - generic:
+        - generic:
+          - generic:
+            - img "Cloudflare wordmark"
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic: Getting started
+              - link "Plans" [ref=e1395] [cursor=pointer]:
+                - /url: /plans/
+              - link "Contact sales" [ref=e1396] [cursor=pointer]:
+                - /url: /resource/contact-enterprise-sales/
+              - link "Partners" [ref=e1397] [cursor=pointer]:
+                - /url: /partners/
+              - link "Find a partner" [ref=e1398] [cursor=pointer]:
+                - /url: https://partnerlocator.cloudflare.com/dashboard
+              - link "Startups" [ref=e1399] [cursor=pointer]:
+                - /url: /startups/
+              - link "Under attack?" [ref=e1400] [cursor=pointer]:
+                - /url: /under-attack-hotline/
+              - link "Domain name search" [ref=e1401] [cursor=pointer]:
+                - /url: https://domains.cloudflare.com/
+            - generic:
+              - generic:
+                - generic: Company
+              - link "About" [ref=e1402] [cursor=pointer]:
+                - /url: /about/
+              - link "Careers" [ref=e1403] [cursor=pointer]:
+                - /url: /careers/
+              - link "Investors" [ref=e1404] [cursor=pointer]:
+                - /url: https://cloudflare.net/
+              - link "Press" [ref=e1405] [cursor=pointer]:
+                - /url: /press/
+              - link "Press kit" [ref=e1406] [cursor=pointer]:
+                - /url: /press/press-kit/
+              - link "Global network" [ref=e1407] [cursor=pointer]:
+                - /url: /network/
+          - generic:
+            - generic:
+              - generic:
+                - generic: Public interest
+              - link "Project Galileo" [ref=e1408] [cursor=pointer]:
+                - /url: /galileo/
+              - link "Athenian Project" [ref=e1409] [cursor=pointer]:
+                - /url: /athenian/
+              - link "Cloudflare for Campaigns" [ref=e1410] [cursor=pointer]:
+                - /url: /campaigns/
+              - link "Project Fairshot" [ref=e1411] [cursor=pointer]:
+                - /url: /fair-shot/
+              - link "Impact/ESG" [ref=e1412] [cursor=pointer]:
+                - /url: /impact/
+            - generic:
+              - generic:
+                - generic: Compliance
+              - link "Compliance resources" [ref=e1413] [cursor=pointer]:
+                - /url: /trust-hub/compliance-resources/
+              - link "Trust Hub" [ref=e1414] [cursor=pointer]:
+                - /url: /trust-hub/
+              - link "Data Protection" [ref=e1415] [cursor=pointer]:
+                - /url: /trust-hub/gdpr/
+              - link "Responsible AI" [ref=e1416] [cursor=pointer]:
+                - /url: /trust-hub/responsible-ai/
+              - link "Transparency report" [ref=e1417] [cursor=pointer]:
+                - /url: /transparency/
+              - link "Report abuse" [ref=e1418] [cursor=pointer]:
+                - /url: /trust-hub/abuse-approach/
+          - generic:
+            - generic:
+              - generic:
+                - generic: Resources
+              - link "App innovation report" [ref=e1419] [cursor=pointer]:
+                - /url: /resource/app-innovation-report/
+              - link "Cloudflare Radar" [ref=e1420] [cursor=pointer]:
+                - /url: https://radar.cloudflare.com/
+              - link "Case studies" [ref=e1421] [cursor=pointer]:
+                - /url: /case-studies/
+              - link "Status" [ref=e1422] [cursor=pointer]:
+                - /url: https://www.cloudflarestatus.com/
+              - link "Support" [ref=e1423] [cursor=pointer]:
+                - /url: https://support.cloudflare.com/
+              - link "Events" [ref=e1424] [cursor=pointer]:
+                - /url: /events/
+              - link "Blog" [ref=e1425] [cursor=pointer]:
+                - /url: https://blog.cloudflare.com/
+            - generic:
+              - generic:
+                - generic: Developers
+              - link "Documentation" [ref=e1426] [cursor=pointer]:
+                - /url: https://developers.cloudflare.com/
+              - link "Learning center" [ref=e1427] [cursor=pointer]:
+                - /url: /learning/
+              - link "Community" [ref=e1428] [cursor=pointer]:
+                - /url: https://community.cloudflare.com/
+          - generic:
+            - generic:
+              - generic:
+                - generic: Solutions
+              - link "SSE and SASE platform" [ref=e1429] [cursor=pointer]:
+                - /url: /sase/
+              - link "Cloudflare AI Cloud" [ref=e1430] [cursor=pointer]:
+                - /url: /solutions/ai/
+              - link "Frontend Development Platform" [ref=e1431] [cursor=pointer]:
+                - /url: /solutions/frontends/
+              - link "Multi-Tenant Platform Development" [ref=e1432] [cursor=pointer]:
+                - /url: /solutions/platforms/
+              - link "Web Security Platform" [ref=e1433] [cursor=pointer]:
+                - /url: /solutions/security/
+          - generic [ref=e1434]:
+            - link "Start Building" [ref=e1436] [cursor=pointer]:
+              - /url: https://dash.cloudflare.com/sign-up
+              - text: Start Building
+              - img
+            - link "Log In" [ref=e1438] [cursor=pointer]:
+              - /url: https://dash.cloudflare.com/login
+              - text: Log In
+              - img
+        - generic:
+          - generic:
+            - img
+      - generic [ref=e1439]:
+        - img [ref=e1440]
+        - generic [ref=e1441]:
+          - generic [ref=e1442]: © 2026 Cloudflare, Inc.
+          - generic [ref=e1443]:
+            - generic [ref=e1444]:
+              - link "Privacy policy" [ref=e1445] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - text: "|"
+              - link "Report security issues" [ref=e1446] [cursor=pointer]:
+                - /url: https://www.cloudflare.com/disclosure/
+              - text: "|"
+              - link "Terms of use" [ref=e1447] [cursor=pointer]:
+                - /url: /policies/terms/
+              - text: "|"
+              - link "Trademark" [ref=e1448] [cursor=pointer]:
+                - /url: https://www.cloudflare.com/trademark/
+            - generic [ref=e1449]: "|"
+            - button "Your privacy choices" [ref=e1451] [cursor=pointer]:
+              - img [ref=e1452]
+              - generic [ref=e1457]: Your privacy choices

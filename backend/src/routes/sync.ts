@@ -1,6 +1,5 @@
 import { Hono } from 'hono'
 import { Bindings } from '../types'
-import { v4 as uuidv4 } from 'uuid'
 
 const sync = new Hono<{ Bindings: Bindings }>()
 
@@ -18,7 +17,7 @@ sync.post('/', async (c) => {
 
     for (const record of records) {
       try {
-        const id = uuidv4()
+        const id = crypto.randomUUID()
         const now = new Date().toISOString()
         const data = record.recordData || record
 
@@ -50,7 +49,7 @@ function buildInsertSQL(data: Record<string, unknown>, id: string, now: string):
   const columns = [
     'id', 'local_id', 'device_id', 'volunteer_id', 'fecha', 'numero_lista', 'zona_origen',
     'punto_registro', 'elaborado_por', 'nombres', 'apellidos', 'ci', 'edad', 'telefono',
-    'parroquia', 'ref_gf', blanket', 'fecha_hora_creacion', 'fecha_hora_sincronizacion',
+    'parroquia', 'ref_gf', 'blanket', 'fecha_hora_creacion', 'fecha_hora_sincronizacion',
     'estado_sincronizacion', 'latitud', 'longitud', 'precision_gps', 'fecha_hora_captura_gps',
     'estado_permiso_gps', 'mensaje_error_gps'
   ]

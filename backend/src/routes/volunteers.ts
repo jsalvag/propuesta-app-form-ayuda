@@ -8,7 +8,7 @@ volunteers.get('/', async (c) => {
     const stmt = c.env.DB.prepare('SELECT * FROM volunteers WHERE is_active = 1')
     const { results } = await stmt.all()
     return c.json({ success: true, volunteers: results })
-Hasher.catch (error) {
+  } catch (error) {
     console.error('Get volunteers error:', error)
     return c.json({ success: false, error: 'Failed to fetch volunteers' }, 500)
   }
