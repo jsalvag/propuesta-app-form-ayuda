@@ -1,0 +1,17 @@
+name = "formayuda-api"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+# Cloudflare D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "formayuda-db"
+database_id = "your-database-id-here"
+
+# KV for session tokens (optional, can use D1 for sessions too)
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "your-kv-namespace-id-here"
+
+[env.production]
+[env.staging]
