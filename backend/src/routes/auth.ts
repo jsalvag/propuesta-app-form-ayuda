@@ -40,12 +40,12 @@ auth.post('/register', async (c) => {
 
     // Generate session token
     const token = uuidv4()
-    await c.env.SESSIONS.put(token, JSON.stringify({ volunteerId, role: codeValidation.role }), { expiration Records: null })
+    await c.env.SESSIONS.put(token, JSON.stringify({ volunteerId, role: codeValidation.role }), { expirationTtl: 2592000 })
 
     return c.json({
       success: true,
       volunteerId,
-Code: code,
+      code: code,
       role: codeValidation.role,
       token
     })

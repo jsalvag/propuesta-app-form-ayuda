@@ -7,5 +7,12 @@
     "frontend",
     "backend",
     "shared"
-  ]
+  ],
+  "devDependencies": {
+    "wrangler": "^4.105.0"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20260627.1",
+    "hono": "^4.12.27"
+  }
 }
