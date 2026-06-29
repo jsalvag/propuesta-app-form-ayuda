@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { getPendingRecords, markAsSynced, PersonRecord } from '../db/indexeddb';
 import { useSyncStore } from '../store/useSyncStore';
 import { useAuth } from '../hooks/useAuth';
+import { API_BASE_URL } from '../config';
 
 export default function SyncPage() {
   const [pending, setPending] = useState<PersonRecord[]>([]);
@@ -23,7 +24,7 @@ export default function SyncPage() {
     try {
       const records = await getPendingRecords();
       if (records.length === 0) { setMsg('No hay registros pendientes'); setSyncing(false); return; }
-      const response = await fetch('/api/sync', {
+      const response = await fetch(`${API_BASE_URL}/sync`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + (token || '') },
         body: JSON.stringify({ records })

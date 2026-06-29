@@ -44,7 +44,7 @@
                   - textbox "Password" [ref=e82]
                   - button "Show" [ref=e83] [cursor=pointer]:
                     - img [ref=e84]
-            - button "Sign in" [ref=e88] [cursor=pointer]:
+            - button "Sign in" [disabled] [ref=e88]:
               - generic [ref=e90]: Sign in
         - generic [ref=e91]:
           - generic [ref=e92]:
